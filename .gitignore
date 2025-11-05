@@ -1,2 +1,4 @@
-.lengenv/
-.env/
+.lengenv/*
+.env/*
+
+*.pyc
